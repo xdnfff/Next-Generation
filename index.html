@@ -1,0 +1,394 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Next Generation</title>
+    <link rel="stylesheet" href="style.css" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Rethink+Sans:ital,wght@0,400..800;1,400..800&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body>
+    <header class="header">
+      <div class="header__container">
+        <div class="header__top">
+          <nav class="menu">
+            <ul class="menu__list">
+              <li class="menu__item">
+                <a href="#" class="menu__link">Product</a>
+              </li>
+              <li class="menu__item">
+                <a href="#" class="menu__link">Plans</a>
+              </li>
+              <li class="menu__item">
+                <a href="#" class="menu__link">Blog</a>
+              </li>
+              <li class="menu__item">
+                <div class="header__top-button">
+                  <a href="#" class="menu__link">Get Updates</a>
+                </div>
+              </li>
+            </ul>
+          </nav>
+        </div>
+        <div class="header__content">
+          <div class="header__title-block">
+            <div class="header__title">
+              <p class="header__text">Dekks</p>
+              <p class="header__text-button">coming soon</p>
+            </div>
+            <h1 class="header__main-text">Next Generation</h1>
+          </div>
+          <div class="header__bottom-block">
+            <form action="" method="post" class="header__bottom-form">
+              <input type="email" id="email" class="header__bottom-input" />
+              <button class="header__bottom-button">Notify Me ✌️</button>
+            </form>
+            <p class="header__bottom-text">
+              Be first on launch and updates.
+              <a href="#" class="header__bottom-link">GDPR</a> ready.
+            </p>
+          </div>
+        </div>
+      </div>
+      <div class="header__bottom-icon">
+        <a href="" class="header__bottom-icolink"
+          ><img src="/images/header-bottom-icon.svg" alt=""
+        /></a>
+        <div class="cookie-banner" id="cookieBanner">
+          By continuing to use this site you consent with our
+          <a href="/cookie-policy.html" target="_blank">cookie policy</a>.
+        </div>
+      </div>
+      <script>
+        window.addEventListener("load", () => {
+          const banner = document.getElementById("cookieBanner");
+          banner.classList.add("show");
+
+          setTimeout(() => {
+            banner.classList.remove("show");
+          }, 8000); // скрыть через 3 секунды
+        });
+      </script>
+    </header>
+    <main>
+      <section class="grid__block">
+        <div class="grid__content">
+          <div class="grid__panel">
+            <ul class="grid__windows">
+              <li class="grid__item"></li>
+              <li class="grid__item"></li>
+              <li class="grid__item"></li>
+            </ul>
+          </div>
+          <div class="grid__background">
+            <ul class="grid__main-panels">
+              <li class="grid__item-first">
+                <img src="/images/rectongle.svg" alt="" />
+              </li>
+              <li class="grid__item-second">
+                <img src="/images/circle.svg" alt="" />
+              </li>
+            </ul>
+            <ul class="grid__second-panels">
+              <li class="grid__item-one">
+                <img src="/images/circle2.svg" alt="" />
+              </li>
+              <li class="grid__item-two">
+                <img src="/images/squere.svg" alt="" />
+              </li>
+            </ul>
+          </div>
+        </div>
+      </section>
+      <div class="links__container">
+        <div class="links__content">
+          <ul class="links__link">
+            <li class="links__item">
+              <img src="/images/num-bers.svg" alt="" />
+            </li>
+            <li class="links__item">
+              <img src="/images/managments-artist.svg" alt="" />
+            </li>
+            <li class="links__item"><img src="/images/032c.svg" alt="" /></li>
+            <li class="links__item">
+              <img src="/images/trauminc.svg" alt="" />
+            </li>
+            <li class="links__item">
+              <img src="/images/intmagic.svg" alt="" />
+            </li>
+          </ul>
+        </div>
+      </div>
+      <section class="creators">
+        <div class="creators__container">
+          <div class="creators__content">
+            <div class="creators__title-block">
+              <h2 class="creators__title">For creators, by creators 👈</h2>
+              <p class="creators__text">
+                The all-in-one presentation app for creative troops and solo
+                forces. Create, share and view ideas in an engaging and powerful
+                new way. A design driven deck engine, that speeds up and
+                simplifies presentations for everyone, with any content on any
+                screen. Present hands-off, remote or IRL.
+              </p>
+              <p class="creators__text-bottom">
+                Dekks is coming this spring. Are you an enterprise with special
+                requirements?
+              </p>
+              <p class="creators__text-bottom">
+                we can meet your company policy.<a
+                  class="creators__text-link"
+                  href="#"
+                  >Tell us how</a
+                >
+              </p>
+            </div>
+            <div class="creators__block">
+              <div class="creators__block-one">
+                <h3 class="creators__design">Design</h3>
+                <p class="creators__design-title">Born to perform.</p>
+                <p class="creators__design-top">
+                  Design intuitively and keep your brand identity in sync across
+                  your workspace.
+                </p>
+                <p class="creators__design-bottom">
+                  Share text styles, custom fonts, colors and brand assets.
+                </p>
+                <ul class="creators__design-icon">
+                  <li class="creators__item">
+                    <img src="/images/design-ico1.svg" alt="" />
+                  </li>
+                  <li class="creators__item">
+                    <img src="/images/design-ico2.svg" alt="" />
+                  </li>
+                  <li class="creators__item">
+                    <img src="/images/design-ico3.svg" alt="" />
+                  </li>
+                </ul>
+              </div>
+              <div class="creators__block-two">
+                <h3 class="creators__design">Content</h3>
+                <p class="creators__design-title">Team focus.</p>
+                <p class="creators__design-top">
+                  Kick-off ideas fast with reusable block injection and the
+                  smart asset library.
+                </p>
+                <p class="creators__content-bottom">
+                  The smart asset library makes everything you create or add
+                  reusable, even text and slides.
+                </p>
+                <ul class="creators__content-icon">
+                  <li class="creators__item">
+                    <img src="/images/content-ico1.svg" alt="" />
+                  </li>
+                  <li class="creators__item-li">
+                    <img src="/images/content-ico2.svg" alt="" />
+                  </li>
+                  <li class="creators__item-li">
+                    <img src="/images/content-ico3.svg" alt="" />
+                  </li>
+                </ul>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+      <section class="minor">
+        <div class="minor__container">
+          <div class="minor__content">
+            <div class="minor__title">
+              <h3 class="minor__text">
+                Everything you need to collaborate tighter, create faster and
+                present better.
+              </h3>
+            </div>
+            <div class="minor__bottom-panel">
+              <div class="minor__panel-one">
+                <div class="minor__title-block">
+                  <h4 class="minor__panel-title">Experience</h4>
+                  <p class="minor__panel-top">
+                    Stop clicking and start scrolling.
+                  </p>
+                  <p class="minor__panel-mid">
+                    Made for any screen and any content with zero detours.
+                  </p>
+                  <p class="minor__panel-under">
+                    Present hands-off, remote or in person. No broken fonts,
+                    video placeholders and missing assets.
+                  </p>
+                </div>
+                <img
+                  class="minor__panel-img"
+                  src="/images/minor-img.svg"
+                  alt="minor img"
+                />
+              </div>
+              <div class="minor__panel-two">
+                <h4 class="minor__panel-title">Management</h4>
+                <p class="minor__panel-top">Ultimate control.</p>
+                <p class="minor__panel-mid">
+                  Manage your team, control access and analyse your decks in
+                  real-time.
+                </p>
+                <p class="minor__panel-under">
+                  Quickly gain insights and stay up to date with decks that are
+                  shared outside of your company.
+                </p>
+                <ul class="minor__under-ico">
+                  <li class="minor__item">
+                    <img src="/images/minor-ico1.svg" alt="" />
+                  </li>
+                  <li class="minor__item">
+                    <img src="/images/minor-ico2.svg" alt="" />
+                  </li>
+                  <li class="minor__item">
+                    <img src="/images/minor-ico3.svg" alt="" />
+                  </li>
+                </ul>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+      <section class="hood">
+        <div class="hood__container">
+          <div class="hood__content">
+            <div class="hood__text-block">
+              <h5 class="hood__title">Under the hood ⚡️</h5>
+              <p class="hood__text">Made for speed and zero bottlenecks.</p>
+            </div>
+            <ul class="hood__line-one">
+              <li class="hood__item">
+                <img src="/images/hood-line1-ico1.svg" alt="" />
+                <p class="hood__item-title">Identities.</p>
+                <p class="hood__item-text">
+                  Keep your identity consistent and your resources in sync.
+                </p>
+              </li>
+              <li class="hood__item">
+                <img src="/images/hood-line1-ico2.svg" alt="" />
+                <p class="hood__item-title">Blocks.</p>
+                <p class="hood__item-text">
+                  Create and save custom slide layouts with easy drag & drop
+                  blocks.
+                </p>
+              </li>
+              <li class="hood__item">
+                <img src="/images/hood-line1-ico3.svg" alt="" />
+                <p class="hood__item-title">Layouts.</p>
+                <p class="hood__item-text">
+                  Design flexible layouts for any device and every screen.
+                </p>
+              </li>
+              <li class="hood__item">
+                <img src="/images/hood-line1-ico4.svg" alt="" />
+                <p class="hood__item-title">Controls.</p>
+                <p class="hood__item-text">
+                  Simply admin your team, workspace and integrations.
+                </p>
+              </li>
+            </ul>
+            <ul class="hood__line-two">
+              <li class="hood__item">
+                <img src="/images/hood-line2-ico1.svg" alt="" />
+                <p class="hood__item-title">Assets.</p>
+                <p class="hood__item-text">
+                  Use the smart asset library to manage your content with ease.
+                </p>
+              </li>
+              <li class="hood__item">
+                <img src="/images/hood-line2-ico2.svg" alt="" />
+                <p class="hood__item-title">Collaboration.</p>
+                <p class="hood__item-text">
+                  Edit with your team in real-time or invite view only guests.
+                </p>
+              </li>
+              <li class="hood__item">
+                <img src="/images/hood-line2-ico3.svg" alt="" />
+                <p class="hood__item-title">Merge.</p>
+                <p class="hood__item-text">
+                  Import your slides dynamically from other decks for rapid
+                  creation.
+                </p>
+              </li>
+              <li class="hood__item">
+                <img src="/images/hood-line2-ico4.svg" alt="" />
+                <p class="hood__item-title">Insights.</p>
+                <p class="hood__item-text">
+                  Get real-time analytics about your presentation decks.
+                </p>
+              </li>
+            </ul>
+          </div>
+        </div>
+      </section>
+      <section class="blog">
+        <div class="blog__container">
+          <div class="blog__content">
+            <div class="blog__top">
+              <h6 class="blog__title">Blog 🎓</h6>
+              <a href="" class="blog__link">What’s new?</a>
+            </div>
+            <div class="blog__banner">
+              <ul class="blog__read">
+                <li class="blog__item">
+                  <img class="blog__img" src="/images/blog-img.png" alt="" />
+                </li>
+                <li class="blog__item">
+                  <img class="blog__img" src="/images/blog-ico1.svg" alt="" />
+                </li>
+                <li class="blog__item2">
+                  <img class="blog__img" src="/images/blog-ico2.svg" alt="" />
+                </li>
+              </ul>
+            </div>
+            <div class="blog__link-button">
+              <a href="" class="blog__link-more">Read all</a>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+    <footer class="footer">
+      <div class="footer__container">
+        <div class="footer__content">
+          <div class="footer__form">
+            <form action="" method="post" class="footer__form-form">
+              <input type="mail" class="footer__input" />
+              <button class="footer__button">Subscribe</button>
+            </form>
+            <p class="footer__form-text">
+              Get news and updates.
+              <a class="footer__form-link" href="">GDPR</a> ready.
+            </p>
+          </div>
+          <div class="footer__links">
+            <ul class="footer__links-dekks">
+              <li class="footer__item-dekks">Dekks</li>
+              <li class="footer__item"><a href="">Product</a></li>
+              <li class="footer__item"><a href="">Plans</a></li>
+              <li class="footer__item"><a href="">Blog</a></li>
+            </ul>
+            <ul class="footer__links-Company">
+              <li class="footer__item-dekks">Company</li>
+              <li class="footer__item"><a href="">About</a></li>
+              <li class="footer__item"><a href="">Press</a></li>
+              <li class="footer__item"><a href="">Jobs</a></li>
+            </ul>
+            <ul class="footer__links-Legal">
+              <li class="footer__item-dekks">Legal</li>
+              <li class="footer__item"><a href="">Privacy</a></li>
+              <li class="footer__item"><a href="">Terms</a></li>
+              <li class="footer__item"><a href="">Cookies</a></li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </footer>
+  </body>
+</html>
